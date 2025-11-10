@@ -1,0 +1,97 @@
+body{
+    background-color: rgb(0, 0, 0);
+}
+header{
+    /*contenido superior de la pagina*/
+    background-color: #E5C85F;
+    width: 100%;
+    height: clamp(50px, 7vh, 120px);
+    display: flex;
+}
+.img{
+    /*contenido de logo de la pagina*/
+    display: block;
+    text-align: left;
+    height: clamp(50px, 7vh, 120px);
+}
+.paginas{
+    /*contenido de paginas*/
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+main{
+    /*Agregar contenido de la parte media de la pagina*/
+    background-color: rgb(255, 255, 255);
+    align-content: center;
+    height: 97vh;
+}
+.contenido{
+    background-color: khaki;
+    height: 100%;
+}
+h2{
+    font-size: 40px;
+    color: rgb(167, 167, 255);
+}
+.agregacion{
+    /*parte donde estara cada elemento*/
+    background-color: aquamarine;
+    justify-items: center;
+
+}
+#agregar_nuevo{
+    /*boton para agregar nuevo personeje*/
+    width: 300px;
+    height: 30px;
+    font-family: sans-serif;
+    font-size: 25px;
+    background: aqua;
+    border: solid salmon 3px;
+    cursor: pointer;
+}
+.personaje{
+    /*parte donde estara el contenido del personaje*/
+    background-color: #E0DCCB;
+    flex-wrap: nowrap;
+    width: 800px;
+    border: 2px solid;
+    height: 120px;
+    display: flex;
+    float: left;
+    overflow: auto;
+    display: none;
+}
+.img_oc{
+    margin-left: 10px;
+    object-fit: cover;
+    width: 120px;
+    height: 120px;
+    border-radius: 100px;
+    background-color: rgb(0, 0, 0);
+}
+.img_oc.img{
+    max-width: 100%;
+    object-fit: cover;
+}
+.contenido_personajes{
+    flex-wrap: wrap;
+    color: rgb(255, 255, 255);
+    gap: 7%;
+    margin-left: 30px;
+    display: flex;
+}
+.identificador{
+    font-size: 20px;
+    color: red;
+}
+#formulario{
+    background-color: rgb(255, 255, 255);
+    border: solid 5px #E5C85F;
+    width: 30%;
+    padding: 1%;
+    overflow: auto;
+    display: none;
+    z-index: 10;
+}

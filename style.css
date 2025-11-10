@@ -1,0 +1,107 @@
+body{
+    background-color: rgb(0, 0, 0);
+    height: 100%;
+    width: 100%;
+    z-index: 1;
+}
+header{
+    /*contenido superior de la pagina*/
+    background-color: #E5C85F;
+    width: 100%;
+    height: clamp(50px, 7vh, 120px);
+}
+.img{
+    /*contenido de logo de la pagina*/
+    display: block;
+    text-align: left;
+    height: clamp(50px, 7vh, 120px);
+}
+main{
+    /*Agregar contenido de la parte media de la pagina*/
+    height: clamp(100px, 85vh, 2300px);
+    width: 100%;
+    align-content: center;
+}
+.contenido{
+    /*seccion de contenido formulario*/
+    align-items: center;
+    display: flex;
+    background-color: #E0DCCB;
+    width: 100%;
+    height: clamp(250px, 60vh, 2300px);
+}
+.informacion{
+    /*seccion con informacion de la pagina (P-OC)*/
+    padding: 5px;
+    z-index: 10;
+    margin: clamp(50px, 30vw, 100px);
+    left: 0px;
+    text-align: center;
+    width: clamp(250px, 80vh, 2300px);
+    height: 300px;
+    background-color: #E5C85F;
+}
+.login{
+    /*Seccion de contenido de formulario*/
+    border: solid 0.8vh #E5C85F;
+    background-color: #ffffff;
+    text-align: center;
+    right: 0;
+    position: absolute;
+    width: clamp(min(400px, 150px), 60vw, max(2000px,530px));
+    height: clamp(min(400px, 250px), 80vh, max(2000px,1030px));
+}
+@media screen and (max-width: 200px){
+    .login{
+        margin: clamp(0px, 10%, 50px);
+    }
+}
+@media screen and (min-width: 900px){
+    .login{
+        margin: clamp(50px, 20vh, 100px);
+    }
+}
+.contenido_login{
+    background-color: #ffe5e5;
+    text-align: center;
+}
+.sesion{
+    /*campo de correo y contraseña*/
+    background-color: #fff7da;
+}
+h1{
+    font-size: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    height: 100px;
+}
+label{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+.indicacion{
+    /*correo y contrasena = LABEL*/
+    width: 150px;
+    padding-top: 30px;
+    height: 70px;
+    cursor: pointer;
+    background-color: aquamarine;
+}
+.campo{
+    /*campo a llenar del formulario = input*/
+    width: 230px;
+    cursor: text;
+}
+.Inicio{
+    /*boton para iniciar sesion*/
+    width: 300px;
+    align-items: center;
+    cursor: pointer;
+    background-color: rgb(96, 123, 255);
+}
+footer{
+    /*Agregar contenido de la parte inferior de la pagina*/
+    width: 30%;
+}
+.contactar{
+    background-color: rgb(255, 97, 97);
+}

@@ -23,12 +23,12 @@ header{
 }
 main{
     /*Agregar contenido de la parte media de la pagina*/
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
     align-content: center;
     height: 97vh;
 }
 .contenido{
-    background-color: khaki;
+    background-color: rgb(0, 0, 0);
     height: 100%;
 }
 h2{
@@ -37,7 +37,7 @@ h2{
 }
 .agregacion{
     /*parte donde estara cada elemento*/
-    background-color: aquamarine;
+    background-color: rgb(0, 0, 0);
     justify-items: center;
 
 }

@@ -28,79 +28,51 @@
         <!--contenido de la parte media de la pagina-->
         <div class="contenido">
             <!--contenido de interaccion-->
-            <!--datos que debe tener el contenido: 
-                1-boton de agregado
-                2-foto del personaje
-                3-formulario para agregar datos al personaje
-                    como predeterminado debe tener:
-                        1-Agregar imagen:
-                            *al agregar debe tener la opcion de si quiere agregarse desde el monitor o desde la galeria, en caso de no haber nada en la galeria dar a crear galeria de personaje*
-                        2-Nombre
-                        3-Apellido
-                        4-Fecha
-                        5-Mundo
-                            *En caso de no tener lista de mundo se le da la opcion de agregar nuevo mundo en donde se crea una carpeta para los personajes que estaran en el mismo mundo que este*
-                        6-Personalidad
-                        7-Apariencia
-                        8-Historia
-                        9-datos del personaje
-                        10-personajes conocidos
-                4-botones de eliminar y editar
-            -->
             <div class="agregacion">
                 <div class="cuadro">
-                    <H2>Personajes</H2>
+                    <H2 id="pj">Personajes</H2>
                 </div>
-                <div class=" personaje">
-                    <div class="contenido_personajes">
-                        <img class="img_oc" src="fefefew.png">
-                        <p class="identificador"> Nombre </p>
-                        <p class="identificador"> Apellido </p>
-                        <P> Apariencia </P>
-                        <p> Personalidad </p>
-                    </div>
+                <div class="contenedor_personaje" id="contenedor_personaje">
                 </div>
-                <form id="formulario">
+                <form action="conec-contenido.php" method="POST" id="formulario">
                     <div class="imagen">
-                        <img src="img" id="img">
-                        <input type="file" accept="image/png, image/jpeg" id="imagen_personaje">
-                        <button> Galeria </button>
+                        <input name="Imagen_OC" type="file" accept="image/png, image/jpeg" id="imagen_personaje">
                     </div>
                     <div>
                         <label>Nombre</label>
-                        <input type="text" id="nombre_personaje" placeholder="Name" required>
+                        <input name="Nombre_OC" type="text" id="nombre_personaje" placeholder="Name" required>
                     </div>
                     <div>
                         <label> Apellido </label>
-                        <input type="text" id="apellido_personaje" placeholder="Last name" required>
+                        <input name="Apellido_OC" type="text" id="apellido_personaje" placeholder="Last name" required>
                     </div>
                     <div>
                         <label>Fecha</label>
-                        <input type="date" id="fecha_personaje" placeholder="birthday">
+                        <input name="Fecha_OC" type="date" id="fecha_personaje">
                     </div>
                     <div>
                         <label>Edad</label>
-                        <input type="number" id="edad_personaje" placeholder="age">
+                        <input name="Edad_OC" type="number" id="edad_personaje" placeholder="age">
                     </div>
                     <div>
                         <label> Personalidad</label>
-                        <textarea type="text" id="personalidad_personaje" maxlength="500"> </textarea>
+                        <textarea name="Personalidad_OC" type="text" id="personalidad_personaje" maxlength="500"> </textarea>
                     </div>
                     <div>
                         <label>Apariencia</label>
-                        <textarea type="text" id="apariencia_personaje" maxlength="500"> </textarea>
+                        <textarea name="Apariencia_OC" type="text" id="apariencia_personaje" maxlength="500"> </textarea>
                     </div>
                     <div>
                         <label> Historia </label>
-                        <textarea type="text" id="historia_personaje" maxlength="1000"> </textarea>
+                        <textarea name="Historia_OC" type="text" id="historia_personaje" maxlength="1000"></textarea>
                     </div>
                     <div>
                         <label> Datos </label>
-                        <textarea type="text" id="historia_personaje" maxlength="500"> </textarea>
+                        <textarea name="Datos_OC" type="text" id="datos_personaje" maxlength="500"></textarea>
                     </div>
                     <div>
                         <button type="button" onclick="eliminar()"> Cancelar </button>
-                        <button id="guardar" type="submit" onclick="Guardar_personaje()"> Guardar </button>
+                        <button id="guardar" type="submit" name="Guardar"> Guardar </button>
                     </div>
                 </form>
                 <div>

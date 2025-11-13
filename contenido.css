@@ -5,8 +5,12 @@ header{
     /*contenido superior de la pagina*/
     background-color: #E5C85F;
     width: 100%;
-    height: clamp(50px, 7vh, 120px);
+    height: clamp(30px, 7vh, 120px);
     display: flex;
+}
+#pj{
+    color:blue;
+    font-size: clamp(40px, 27%, 300px);
 }
 .img{
     /*contenido de logo de la pagina*/
@@ -25,7 +29,7 @@ main{
     /*Agregar contenido de la parte media de la pagina*/
     background-color: rgb(0, 0, 0);
     align-content: center;
-    height: 97vh;
+    height: 100%;
 }
 .contenido{
     background-color: rgb(0, 0, 0);
@@ -37,6 +41,7 @@ h2{
 }
 .agregacion{
     /*parte donde estara cada elemento*/
+    position: relative;
     background-color: rgb(0, 0, 0);
     justify-items: center;
 
@@ -51,17 +56,30 @@ h2{
     border: solid salmon 3px;
     cursor: pointer;
 }
+.contenedor_personaje{
+    padding: 20px;
+    border: 2px solid chartreuse;
+    align-items: center;
+    justify-content: center;
+    border: solid 4px black;
+}
 .personaje{
     /*parte donde estara el contenido del personaje*/
     background-color: #E0DCCB;
     flex-wrap: nowrap;
-    width: 800px;
-    border: 2px solid;
+    width: clamp(min(290px, 50px), 30vw, max(3000px, 1000px));
+    border: 20px solid;
     height: 120px;
     display: flex;
-    float: left;
     overflow: auto;
-    display: none;
+}
+.imgagenes_personajes{
+    width: 120px;
+    height: 100%;
+}
+.datos{
+    width: 600px;
+    height: auto;
 }
 .img_oc{
     margin-left: 10px;
@@ -76,22 +94,19 @@ h2{
     object-fit: cover;
 }
 .contenido_personajes{
-    flex-wrap: wrap;
-    color: rgb(255, 255, 255);
-    gap: 7%;
-    margin-left: 30px;
+    color: rgb(255, 0, 0);
+    column-gap: 7%;
+    margin-left: 15px;
     display: flex;
 }
-.identificador{
+#nombre_p{
     font-size: 20px;
-    color: red;
+    color: rgb(0, 0, 0);
 }
 #formulario{
     background-color: rgb(255, 255, 255);
     border: solid 5px #E5C85F;
-    width: 30%;
     padding: 1%;
     overflow: auto;
     display: none;
-    z-index: 10;
 }
